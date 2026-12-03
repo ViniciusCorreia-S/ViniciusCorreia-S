@@ -66,14 +66,6 @@ Desenvolvedor full-stack em formação (Engenharia de Software na UCSAL e Projet
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-plain.svg" 
 />
-<!-- <img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/> -->
 <img 
     align="left" 
     alt="C#" 
@@ -82,14 +74,6 @@ Desenvolvedor full-stack em formação (Engenharia de Software na UCSAL e Projet
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" 
 />
-<!-- <img 
-    align="left" 
-    alt=".NetCore" 
-    title=".NetCore"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" 
-/> -->
 <img 
     align="left" 
     alt="MySQL" 
@@ -98,22 +82,6 @@ Desenvolvedor full-stack em formação (Engenharia de Software na UCSAL e Projet
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" 
 />
-<!-- <img 
-    align="left" 
-    alt="Docker" 
-    title="Docker"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg" 
-/> -->
-<!-- <img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/> -->
 
 <br/>
 <br/>
